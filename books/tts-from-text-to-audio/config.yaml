@@ -1,7 +1,7 @@
 title: "TTS ― テキストが音になるまで"
 summary: "Tacotron から VITS、VALL-E、MaskGCT まで——TTS(音声合成)のしくみを1章1テーマ、図と最小限の数式で解きほぐす全31章。"
 topics: ["tts", "音声合成", "機械学習", "深層学習", "vits"]
-published: true
+published: false
 price: 0
 toc_depth: 0
 chapters:

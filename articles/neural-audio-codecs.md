@@ -3,7 +3,7 @@ title: "音声トークナイザ徹底比較 ─ EnCodec / DAC / Mimi / BigCodec
 emoji: "🎼"
 type: "tech"
 topics: ["tts", "音声合成", "コーデック", "llm", "encodec"]
-published: true
+published: false
 ---
 
 ## この記事について

@@ -3,7 +3,7 @@ title: "TTSの評価指標カタログ ─ MOS/UTMOS/WER/SECS を軸で整理す
 emoji: "📏"
 type: "tech"
 topics: ["tts", "音声合成", "評価", "機械学習", "utmos"]
-published: true
+published: false
 ---
 
 ## この記事について

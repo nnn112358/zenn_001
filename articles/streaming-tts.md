@@ -3,7 +3,7 @@ title: "リアルタイム(ストリーミング)TTSの仕組み ─ VITSが一�
 emoji: "⏱️"
 type: "tech"
 topics: ["tts", "音声合成", "ストリーミング", "リアルタイム", "llm"]
-published: true
+published: false
 ---
 
 ## この記事について
